@@ -3,12 +3,14 @@ import { createRouter, createWebHistory } from 'vue-router'
 import Overview from '@/views/Overview.vue'
 import WorkbenchView from '@/views/WorkbenchView.vue'
 import HydrologyDashboard from '@/views/HydrologyDashboard.vue'
+import ReconcileView from '@/views/ReconcileView.vue'
 
 const router = createRouter({
   history: createWebHistory(),
   routes: [
     { path: '/', name: 'overview', component: Overview },
     { path: '/dashboard', name: 'dashboard', component: HydrologyDashboard },
+    { path: '/reconcile', name: 'reconcile', component: ReconcileView },
     { path: '/:moduleKey', name: 'module', component: WorkbenchView, props: true },
   ],
 })
